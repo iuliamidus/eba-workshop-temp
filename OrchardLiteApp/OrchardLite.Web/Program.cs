@@ -1,8 +1,16 @@
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
 using Microsoft.AspNetCore.Hosting;
+using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.Hosting;
+using Microsoft.Extensions.Logging;
 
 namespace OrchardLite.Web
 {
+
     public class Program
     {
         public static void Main(string[] args)
@@ -14,8 +22,9 @@ namespace OrchardLite.Web
             Host.CreateDefaultBuilder(args)
                 .ConfigureWebHostDefaults(webBuilder =>
                 {
-                    webBuilder.UseStartup<Startup>();
-                    webBuilder.UseUrls("http://0.0.0.0:80");
+                    webBuilder.Configure(app => { });
                 });
     }
+
+
 }
